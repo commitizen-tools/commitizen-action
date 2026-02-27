@@ -82,6 +82,9 @@ fi
 if [[ $INPUT_INCREMENT ]]; then
   CZ_CMD+=('--increment' "$INPUT_INCREMENT")
 fi
+if [[ $INPUT_INCREMENT_MODE && ("$INPUT_INCREMENT_MODE" == "linear" || "$INPUT_INCREMENT_MODE" == "exact") ]]; then
+  CZ_CMD+=('--increment-mode' "$INPUT_INCREMENT_MODE")
+fi
 if [[ $INPUT_CHECK_CONSISTENCY == 'true' ]]; then
   CZ_CMD+=('--check-consistency')
 fi

@@ -101,6 +101,10 @@ inputs:
   increment:
     description: "Manually specify the desired increment"
     required: false
+  increment_mode:
+    description: "Mode for incrementing version (linear, exact)"
+    required: false
+    default: "linear"
   check_consistency:
     default: "false"
     description: "check consistency among versions defined in commitizen configuration and version_files"
